@@ -1,3 +1,19 @@
+COMO JUGAR
+----------------------------------------------------------------------------------
+Point and click clasico de fangame de fnaf.
+
+SE RECOMINENDA ENCARECIDAMENTE JUGAR CON AUDIFONOS PARA SABER DE DONDE PROVIENE EL RUIDO
+
+-En la noche se acercara iggy y tienes que detenerla usando las mecanicas calcadas de fnaf 4
+
+-Para acceder a cada parte de la habitacion se usa el click izquierdo
+
+-Para prender la luz el click izquierdo dentro de una habitacion
+
+-Para cerrar la puerta el click derecho
+
+----------------------------------------------------------------------------------
+
 CAPTURAS DEL JUEGO
 
 ----------------------------------------------------------------------------------
